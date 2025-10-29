@@ -348,6 +348,11 @@ input, textarea {
   padding: 14px;
 }
 
+.project-links {
+  display: flex;
+  justify-content: space-around;
+}
+
 .site-footer {
   margin-top: 40px;
   border-top: 1px solid #141c2e;
