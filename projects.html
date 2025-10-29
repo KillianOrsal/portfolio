@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Projets · Killian Orsal</title>
+<meta name="description" content="Portfolio de Killian Orsal — Développeur full stack junior (React.js, Node.js).">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css" />
+<script defer src="assets/script.js"></script>
+
+</head>
+<body>
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="index.html" class="brand">
+      <span class="logo">KO</span>
+      <span class="brand-text">Killian Orsal</span>
+    </a>
+    <nav class="main-nav" id="mainNav">
+      <a href="index.html">Accueil</a>
+      <a href="projects.html">Projets</a>
+      <a href="experience.html">Expériences</a>
+      <a href="skills.html">Compétences</a>
+      <a href="contact.html" class="cta">Contact</a>
+    </nav>
+    <button class="burger" id="burger" aria-label="Ouvrir le menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+<canvas id="bgCanvas" aria-hidden="true"></canvas>
+
+<main class="container page">
+  <h1>Projets</h1>
+  <p class="page-intro">Une sélection de réalisations académiques et personnelles. Code source sur demande.</p>
+
+  <section id="restaurant" class="project glass">
+    <div class="project-head">
+      <h2>Gestion de restaurant — Full‑stack</h2>
+      <span class="tag">React.js</span>
+      <span class="tag">Node.js</span>
+      <span class="tag">SQL</span>
+    </div>
+    <p>Application web pour gérer réservations, menu et opérations. Conception &amp; modélisation de la base de données, API REST, et livrables (analyse et cahier de recettes).</p>
+    <ul class="bullets">
+      <li>Front en React, routing, formulaires validés.</li>
+      <li>Backend Node/Express, endpoints sécurisés.</li>
+      <li>Schéma SQL (Merise), contraintes &amp; index.</li>
+    </ul>
+  </section>
+
+  <section id="epitech" class="project glass">
+    <div class="project-head">
+      <h2>Pack C — Epitech</h2>
+      <span class="tag">C</span>
+      <span class="tag">CSFML</span>
+    </div>
+    <p>Ensemble d’exercices poussés en C&nbsp;: génération procédurale de labyrinthe, clone de Paint, mini‑shell.</p>
+    <ul class="bullets">
+      <li>Structures de données, algorithmes, gestion mémoire.</li>
+      <li>Architecture modulaire, Makefiles, tests.</li>
+      <li>Interfaces via la librairie CSFML pour le projet Paint.</li>
+    </ul>
+  </section>
+
+  <section id="paca" class="project glass">
+    <div class="project-head">
+      <h2>Découverte locale PACA — Mobile</h2>
+      <span class="tag">React Native</span>
+      <span class="tag">API</span>
+    </div>
+    <p>Application mobile visant à dynamiser le tourisme en région PACA via la découverte de lieux, itinéraires et évènements.</p>
+    <ul class="bullets">
+      <li>Recherche par catégories, filtres, favoris.</li>
+      <li>Intégration cartographique et points d’intérêt.</li>
+      <li>Backend léger pour contenus et analytics.</li>
+    </ul>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <p>© <span id="year"></span> Killian Orsal — Développeur Full Stack Junior.</p>
+    <div class="links">
+      <a href="mailto:killian.orsal@gmail.com">Email</a>
+      <a href="https://github.com/" target="_blank" rel="noreferrer">GitHub</a>
+      <a href="assets/Killian-Orsal-CV.pdf" download>Télécharger le CV (PDF)</a>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

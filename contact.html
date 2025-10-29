@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Contact · Killian Orsal</title>
+<meta name="description" content="Portfolio de Killian Orsal — Développeur full stack junior (React.js, Node.js).">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css" />
+<script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+<script src="assets/emailjs-config.js"></script>
+<script defer src="assets/script.js"></script>
+
+</head>
+<body>
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="index.html" class="brand">
+      <span class="logo">KO</span>
+      <span class="brand-text">Killian Orsal</span>
+    </a>
+    <nav class="main-nav" id="mainNav">
+      <a href="index.html">Accueil</a>
+      <a href="projects.html">Projets</a>
+      <a href="experience.html">Expériences</a>
+      <a href="skills.html">Compétences</a>
+      <a href="contact.html" class="cta">Contact</a>
+    </nav>
+    <button class="burger" id="burger" aria-label="Ouvrir le menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+<canvas id="bgCanvas" aria-hidden="true"></canvas>
+
+<main class="container page">
+  <h1>Contact</h1>
+  <p>N’hésite pas à me contacter pour échanger sur vos opportunités d'alternance</p>
+
+  <form class="contact-form glass" id="contactForm">
+    <div class="row">
+      <label>Nom
+        <input type="text" name="name" required />
+      </label>
+      <label>Email
+        <input type="email" name="email" required />
+      </label>
+    </div>
+    <label class="message">Sujet
+      <input type="text" name="title" required />
+    </label>
+    <label class="message">Message
+      <textarea name="message" rows="6" required></textarea>
+    </label>
+    <div class="row end">
+      <button type="submit" class="btn primary">Envoyer</button>
+      <a class="btn" href="mailto:killian.orsal@gmail.com?subject=Contact%20Portfolio">Ou par email</a>
+    </div>
+    <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+  </form>
+
+  <section class="glass contact-cards">
+    <article class="mini-card">
+      <h3>Email</h3>
+      <a href="mailto:killian.orsal@gmail.com">killian.orsal@gmail.com</a>
+    </article>
+    <article class="mini-card">
+      <h3>Téléphone</h3>
+      <p>06 74 31 17 82</p>
+    </article>
+    <article class="mini-card">
+      <h3>Localisation</h3>
+      <p>Aix–Marseille, France</p>
+    </article>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <p>© <span id="year"></span> Killian Orsal — Développeur Full Stack Junior.</p>
+    <div class="links">
+      <a href="mailto:killian.orsal@gmail.com">Email</a>
+      <a href="https://github.com/" target="_blank" rel="noreferrer">GitHub</a>
+      <a href="assets/Killian-Orsal-CV.pdf" download>Télécharger le CV (PDF)</a>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
